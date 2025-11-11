@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Bloomio: HydraPlant</title>
+  <meta name="description" content="Privacy Policy for Bloomio: HydraPlant by Tinoy Mary Jean." />
+  <style>
+    /* ====== Theme ====== */
+    :root {
+      --bg: #0f3d2e;
+      --bg2: #0a2b22;
+      --card: rgba(255,255,255,0.09);
+      --text: #f6fff5;
+      --muted: #cfe8cf;
+      --accent: #8be0a1;
+      --outline: rgba(255,255,255,0.35);
+      --shadow: rgba(0,0,0,0.25);
+    }
+
+    /* Leafy gradient background with subtle SVG pattern (no external assets) */
+    body {
+      margin: 0;
+      color: var(--text);
+      font: 16px/1.7 system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, Noto Sans, sans-serif;
+      background:
+        radial-gradient(1200px 600px at 10% 0%, rgba(139,224,161,0.20), transparent 60%),
+        radial-gradient(1000px 700px at 100% 100%, rgba(106,189,160,0.18), transparent 60%),
+        linear-gradient(145deg, var(--bg2), var(--bg));
+      /* Subtle repeating leaf motif overlay via inline SVG */
+      position: relative;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.7;
+      background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cg fill='none' stroke='%23b5e6c3' stroke-opacity='0.14' stroke-width='1.2'%3E%3Cpath d='M30 210c50-30 80-70 84-124 22 36 56 46 98 40-20 28-28 54-12 92-36-14-63-7-91 16 5-38-8-63-36-84 6 34-8 46-43 60z'/%3E%3Cpath d='M240 70c24 10 42 30 48 64-28-10-49-1-70 16 6-36-3-61-26-84 12 2 30 2 48 4z'/%3E%3Cpath d='M130 300c8-22 22-38 46-52-2 18 4 34 16 50-22 0-40 0-62 2z'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 320px 320px;
+      mix-blend-mode: overlay;
+    }
+
+    /* ====== Layout ====== */
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 18px 80px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      backdrop-filter: blur(8px);
+      background: linear-gradient(180deg, rgba(10,43,34,0.90), rgba(10,43,34,0.55) 60%, transparent);
+      border-bottom: 1px solid var(--outline);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 18px;
+    }
+
+    .leaf {
+      width: 28px; height: 28px; flex: none;
+      filter: drop-shadow(0 2px 6px var(--shadow));
+    }
+
+    h1 {
+      font-size: 28px; margin: 0; letter-spacing: 0.2px;
+    }
+
+    .sub {
+      color: var(--muted); font-size: 14px; margin-top: 2px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--outline);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 12px 40px var(--shadow);
+      backdrop-filter: blur(10px) saturate(120%);
+    }
+
+    main { margin-top: 28px; }
+
+    .meta {
+      display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin: 18px 0 6px;
+    }
+
+    .chip {
+      border: 1px dashed var(--outline);
+      border-radius: 14px;
+      padding: 10px 12px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    h2 { font-size: 22px; margin: 28px 0 8px; }
+    h3 { font-size: 18px; margin: 18px 0 6px; color: var(--muted); }
+    p { margin: 8px 0; }
+    ul { margin: 8px 0 12px 18px; }
+    a { color: var(--accent); text-underline-offset: 3px; }
+
+    nav {
+      display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 6px;
+    }
+    nav a {
+      display: inline-block; padding: 8px 12px; border-radius: 999px; border: 1px solid var(--outline);
+      text-decoration: none; color: var(--text); font-size: 14px;
+      background: rgba(255,255,255,0.06);
+    }
+    nav a:hover { background: rgba(255,255,255,0.12); }
+
+    footer { margin-top: 28px; color: var(--muted); font-size: 14px; }
+
+    /* Print-friendly */
+    @media print {
+      header, nav { display: none; }
+      body { background: #fff; color: #111; }
+      .card { box-shadow: none; border-color: #ddd; }
+      a { color: #0645ad; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand wrap">
+      <!-- Inline leaf icon -->
+      <svg class="leaf" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M20.5 3.5C13 3 6 7.5 4.5 14.5c3-1.5 6-1 8 1 0-2 1.5-5.5 8-12Z" stroke="white" stroke-opacity=".92" stroke-width="1.5"/>
+        <path d="M12.5 12.5c-1 .5-2 .5-3.5 2S7 18 5 20" stroke="white" stroke-opacity=".55" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <h1>Privacy Policy</h1>
+        <div class="sub">Bloomio: HydraPlant — by Tinoy Mary Jean</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <div class="card">
+      <nav aria-label="Table of contents">
+        <a href="#overview">Overview</a>
+        <a href="#data-we-collect">Data We Collect</a>
+        <a href="#use-of-data">How We Use Data</a>
+        <a href="#legal-bases">Legal Bases (GDPR)</a>
+        <a href="#sharing">Sharing & Processors</a>
+        <a href="#retention">Retention</a>
+        <a href="#rights">Your Rights</a>
+        <a href="#permissions">App Permissions</a>
+        <a href="#security">Security</a>
+        <a href="#children">Children</a>
+        <a href="#intl">International Transfers</a>
+        <a href="#changes">Changes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <section id="overview">
+        <p>
+          This Privacy Policy explains how <strong>Bloomio: HydraPlant</strong> (the “App”) by <strong>Tinoy Mary Jean</strong> collects, uses, and shares information when you use our plant‑care features such as watering schedules, reminders, and care insights.
+        </p>
+        <div class="meta">
+          <div class="chip">Effective date: <strong>November 11, 2025</strong></div>
+          <div class="chip">Developer: <strong>Tinoy Mary Jean</strong></div>
+          <div class="chip">Email: <a href="mailto:jaquelinmariejeanne13015@gmail.com">jaquelinmariejeanne13015@gmail.com</a></div>
+          <div class="chip">Phone: <a href="tel:+19597583139">+1&nbsp;959&nbsp;758&nbsp;3139</a></div>
+        </div>
+        <p>
+          By using the App, you agree to the practices described here. If you do not agree, please do not use the App.
+        </p>
+      </section>
+
+      <section id="data-we-collect">
+        <h2>1) Data We Collect</h2>
+        <h3>A. Information you provide</h3>
+        <ul>
+          <li><strong>Plant profiles & schedules</strong> (species, pot size, watering frequency, notes).</li>
+          <li><strong>Account details</strong> (if you create an account): display name, email.</li>
+          <li><strong>Photos</strong> of your plants (if you choose to add them).</li>
+        </ul>
+        <h3>B. Automatically collected information</h3>
+        <ul>
+          <li><strong>Device & app data</strong>: device model, OS, app version, language, time zone.</li>
+          <li><strong>Usage analytics</strong>: screens viewed, taps, session duration (aggregated).</li>
+          <li><strong>Diagnostics/Crash logs</strong>: error reports and performance events.</li>
+        </ul>
+        <h3>C. Information collected with your permission</h3>
+        <ul>
+          <li><strong>Notifications token</strong> for sending watering reminders.</li>
+          <li><strong>Photos/Camera</strong> to attach plant photos (optional).</li>
+          <li><strong>Approximate location</strong> to tailor care tips to local seasons or weather (optional).</li>
+        </ul>
+        <p><em>We do not collect precise geolocation unless you explicitly enable a feature that requires it.</em></p>
+      </section>
+
+      <section id="use-of-data">
+        <h2>2) How We Use Data</h2>
+        <ul>
+          <li>Provide core features: watering schedules, reminders, care logs, and insights.</li>
+          <li>Improve stability and performance, including debugging and preventing misuse.</li>
+          <li>Understand feature adoption through aggregated analytics to enhance the App.</li>
+          <li>Communicate about updates, security notices, or service messages.</li>
+          <li>Comply with legal obligations and enforce our terms.</li>
+        </ul>
+      </section>
+
+      <section id="legal-bases">
+        <h2>3) Legal Bases (GDPR/UK GDPR)</h2>
+        <ul>
+          <li><strong>Performance of a contract</strong> (to provide the App and its features).</li>
+          <li><strong>Legitimate interests</strong> (to maintain and improve the App, prevent fraud/abuse).</li>
+          <li><strong>Consent</strong> (for optional features like notifications, location, or marketing emails).</li>
+          <li><strong>Legal obligation</strong> (where processing is required by law).</li>
+        </ul>
+      </section>
+
+      <section id="sharing">
+        <h2>4) Sharing & Processors</h2>
+        <p>
+          We do not sell your personal information. We may share limited data with trusted <em>processors</em> who help us operate the App, strictly under data‑protection agreements, for purposes such as:
+        </p>
+        <ul>
+          <li>cloud hosting and data storage,</li>
+          <li>analytics and crash reporting,</li>
+          <li>push notifications delivery,</li>
+          <li>customer support tooling.</li>
+        </ul>
+        <p>
+          We may also disclose information if required by law, to protect users, or to defend our rights. In case of a business transfer, your information may be part of the transferred assets with notice where required.
+        </p>
+      </section>
+
+      <section id="retention">
+        <h2>5) Data Retention</h2>
+        <p>
+          We keep personal data only as long as necessary for the purposes described in this Policy, including providing the App and meeting legal, accounting, or reporting requirements. If you delete your account or request deletion, we will delete or anonymize your data within a reasonable period unless we must retain certain information by law.
+        </p>
+      </section>
+
+      <section id="rights">
+        <h2>6) Your Privacy Rights</h2>
+        <p>
+          Depending on your location, you may have rights such as access, correction, deletion, portability, restriction/objection to processing, and withdrawal of consent. To exercise rights, contact us at
+          <a href="mailto:jaquelinmariejeanne13015@gmail.com">jaquelinmariejeanne13015@gmail.com</a>.
+        </p>
+        <h3>California (CCPA/CPRA)</h3>
+        <p>
+          California residents can request details about categories of personal information collected, purposes, and disclosures; request deletion or correction; and opt out of data "sales" or "sharing" (we do not sell personal information). Authorized agents may submit requests with proper documentation.
+        </p>
+        <h3>EEA/UK</h3>
+        <p>
+          You may lodge a complaint with your local supervisory authority. We encourage you to contact us first so we can address your concerns.
+        </p>
+      </section>
+
+      <section id="permissions">
+        <h2>7) App Permissions & Controls</h2>
+        <ul>
+          <li><strong>Notifications</strong>: enable/disable watering reminders in system settings.</li>
+          <li><strong>Photos/Camera</strong>: allow only if you want to attach plant photos; revoke anytime.</li>
+          <li><strong>Location</strong>: optional and approximate; you can deny without losing core features.</li>
+        </ul>
+        <p>
+          You may export or delete your data (where available in-app) or email us to request assistance. Uninstalling the App stops further data collection from your device.
+        </p>
+      </section>
+
+      <section id="security">
+        <h2>8) Security</h2>
+        <p>
+          We use administrative, technical, and organizational measures to protect personal data. No method of transmission or storage is 100% secure, so we cannot guarantee absolute security.
+        </p>
+      </section>
+
+      <section id="children">
+        <h2>9) Children’s Privacy</h2>
+        <p>
+          The App is not directed to children under the age applicable in your jurisdiction (e.g., 13 or 16). We do not knowingly collect personal data from children. If you believe a child provided data, please contact us so we can delete it.
+        </p>
+      </section>
+
+      <section id="intl">
+        <h2>10) International Data Transfers</h2>
+        <p>
+          Where data is transferred internationally, we rely on appropriate safeguards such as Standard Contractual Clauses or other lawful mechanisms, and we take steps to ensure an adequate level of protection.
+        </p>
+      </section>
+
+      <section id="changes">
+        <h2>11) Changes to This Policy</h2>
+        <p>
+          We may update this Policy from time to time. Material changes will be indicated by updating the effective date above and, where appropriate, additional notice in the App. Please review this page periodically.
+        </p>
+      </section>
+
+      <section id="contact">
+        <h2>12) Contact Us</h2>
+        <p>
+          If you have questions or requests regarding this Policy or your personal data, contact us at:
+        </p>
+        <ul>
+          <li>Email: <a href="mailto:jaquelinmariejeanne13015@gmail.com">jaquelinmariejeanne13015@gmail.com</a></li>
+          <li>Phone: <a href="tel:+19597583139">+1&nbsp;959&nbsp;758&nbsp;3139</a></li>
+          <li>Developer: Tinoy Mary Jean</li>
+        </ul>
+      </section>
+
+      <footer>
+        © <span id="year"></span> Tinoy Mary Jean • Bloomio: HydraPlant — All rights reserved.
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // Set footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
